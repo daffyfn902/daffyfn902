@@ -12,13 +12,13 @@
   <a href="mailto:nathanbiru2007@gmail.com">Email</a>
 </p>
 
-### î &nbsp; Currently
+### • Currently
 
 - Building **Quad**, a full-stack campus marketplace app: React Native and TypeScript on a Node/Express API and PostgreSQL, deployed on AWS (Elastic Beanstalk, RDS, S3 + CloudFront, Cognito)
 - Studying Computer Science at **James Madison University**, B.S. expected May 2028
 - Recently a student researcher on the HCI team of JMU's **JACart** autonomous vehicle project, streaming ROS2 data into a live monitoring dashboard
 
-### ĵ &nbsp; Featured
+### • Featured
 
 <!-- FEATURED:START -->
 <p align="center">
@@ -29,7 +29,7 @@
 </p>
 <!-- FEATURED:END -->
 
-### v⃗ &nbsp; Latest work
+### • Latest work
 
 <!-- LATEST:START -->
 - **[sudo_urec](https://github.com/daffyfn902/sudo_urec)** · HTML · pushed 12 days ago  
@@ -42,7 +42,7 @@
   <sub>AI-wrapped to-do list built for a friend.</sub>
 <!-- LATEST:END -->
 
-### w⃗ &nbsp; Experience
+### • Experience
 
 | Where | Role | What I did |
 |---|---|---|
@@ -50,18 +50,19 @@
 | SaNDAI Global | Data & Research Intern<br><sub>Sept 2024 – Sept 2025</sub> | Built Tableau and Power BI dashboards from raw operational data, delivered client-facing research, and supported data storage and automation workflows across AWS and Azure. |
 | World Bank Group | Independent Evaluation Group Intern<br><sub>June 2024 – Aug 2024</sub> | Evaluated 200+ IEG Academy publications for training relevance and published 12 video publications on the IEG intranet. |
 
-### u⃗ &nbsp; Hackathons & activities
+### • Hackathons & activities
 
 - **HooHacks**: built [CarbonCoach](https://github.com/daffyfn902/CarbonCoach-HooHacks), a Flask + scikit-learn app that predicts carbon footprints (Random Forest, R² 0.84) and gives Gemini-powered recommendations
 - **Microsoft x Prem Hackathon**: [microsoftPremHackathon](https://github.com/daffyfn902/microsoftPremHackathon)
 - **Makeathon**: [sudo_urec](https://github.com/daffyfn902/sudo_urec)
 - **JACart Autonomous Vehicle Project**: human–computer interaction team
 
-### det(A) &nbsp; Stack
+### • Stack
 
-<p>
+<!-- Wrapped in <picture> so GitHub doesn't turn the icons into a link. -->
+<picture>
   <img src="https://skillicons.dev/icons?i=py,r,ts,js,java,react,nodejs,express,flask,fastapi,sklearn,postgres,aws,azure,git,ros&perline=8" alt="Python, R, TypeScript, JavaScript, Java, React, Node.js, Express, Flask, FastAPI, scikit-learn, PostgreSQL, AWS, Azure, Git, ROS">
-</p>
+</picture>
 
 <sub>Also: SQL, React Native, Tableau, Power BI, Gemini API, Claude, GitHub Copilot.</sub>
 

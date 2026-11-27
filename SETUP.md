@@ -31,4 +31,3 @@ Note: `--offline` writes placeholder cards/rows into README.md. Run it once with
 
 ## Notes
 - The banner and cards are animated SVGs (CSS animations — GitHub strips scripts but keeps these). They hold still for visitors who have "reduce motion" turned on.
-- Section headings use plain Unicode symbols (î, ĵ, v⃗) — GitHub does not render math inside headings.
