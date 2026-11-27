@@ -13,13 +13,13 @@
   <a href="mailto:you@example.com">Email</a>
 </p>
 
-### $\hat{\imath}$ &nbsp; Currently
+### î &nbsp; Currently
 
 - [Placeholder] What you're building or working on right now
 - [Placeholder] What you're studying, and where
 - [Placeholder] A club, research group, or side project you're active in
 
-### $\hat{\jmath}$ &nbsp; Featured
+### ĵ &nbsp; Featured
 
 <!-- FEATURED:START -->
 <p align="center">
@@ -30,7 +30,7 @@
 </p>
 <!-- FEATURED:END -->
 
-### $\vec{v}$ &nbsp; Latest work
+### v⃗ &nbsp; Latest work
 
 <!-- LATEST:START -->
 - **[sudo_urec](https://github.com/daffyfn902/sudo_urec)** · HTML · pushed 12 days ago  
@@ -43,19 +43,19 @@
   <sub>Ai wrapped to do list for my friend journi</sub>
 <!-- LATEST:END -->
 
-### $\vec{w}$ &nbsp; Experience
+### w⃗ &nbsp; Experience
 
 | Where | Role | What I did |
 |---|---|---|
 | [Company / Lab] | [Role] | [Placeholder] One line about the impact you had. |
 | [Company / Lab] | [Role] | [Placeholder] One line about the impact you had. |
 
-### $\vec{u}$ &nbsp; Wins
+### u⃗ &nbsp; Wins
 
 - [Placeholder] Award, hackathon placing, or competition result
 - [Placeholder] Another one
 
-### $\det(A)$ &nbsp; Stack
+### det(A) &nbsp; Stack
 
 <!--
   Replace the icon list with your own tools. Icon names: https://skillicons.dev
