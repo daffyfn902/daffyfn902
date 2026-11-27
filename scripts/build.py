@@ -175,8 +175,8 @@ def latest_block(repos: list[dict]) -> str:
     for repo in repos:
         lang = f" · {repo['language']}" if repo.get("language") else ""
         desc = repo.get("description") or ""
-        if len(desc) > 90:
-            desc = desc[:88].rstrip() + "…"
+        if len(desc) > 120:
+            desc = desc[:118].rsplit(" ", 1)[0].rstrip(".,;: ") + "…"
         line = f"- **[{repo['name']}]({repo['html_url']})**{lang} · {days_ago(repo['pushed_at'])}"
         if desc:
             line += f"  \n  <sub>{escape(desc, quote=False)}</sub>"
@@ -205,6 +205,12 @@ def main() -> None:
 
     exclude = {n.lower() for n in config.get("exclude", [])} | {user.lower()}  # skip the profile repo itself
     repos = [r for r in repos if not r.get("fork") and not r.get("archived") and r["name"].lower() not in exclude]
+
+    # Optional per-repo description overrides from profile.json (keys are repo names, case-insensitive).
+    overrides = {k.lower(): v for k, v in config.get("descriptions", {}).items()}
+    for r in repos:
+        if r["name"].lower() in overrides:
+            r["description"] = overrides[r["name"].lower()]
 
     # Featured: the names you pin in profile.json, otherwise your most-starred repos.
     by_name = {r["name"].lower(): r for r in repos}

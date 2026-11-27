@@ -1,31 +1,30 @@
 <!--
-  Profile README. Everything in [brackets] is a placeholder — replace it with your real details.
+  Profile README for Nathan Biru.
   The FEATURED and LATEST blocks are rewritten by scripts/build.py; edit outside the markers.
 -->
 
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Nathan — a coordinate grid shearing and rotating, with basis vectors i-hat and j-hat">
+  <img src="assets/banner.svg" width="100%" alt="Nathan — CS @ JMU · full-stack, cloud & ML — over a coordinate grid shearing and rotating with its basis vectors">
 </p>
 
 <p align="center">
-  <a href="https://your-portfolio-site.com"><b>[your-portfolio-site.com]</b></a> &nbsp;/&nbsp;
-  <a href="https://www.linkedin.com/in/your-handle">LinkedIn</a> &nbsp;/&nbsp;
-  <a href="mailto:you@example.com">Email</a>
+  <a href="https://www.linkedin.com/in/nathanbiru">LinkedIn</a> &nbsp;/&nbsp;
+  <a href="mailto:nathanbiru2007@gmail.com">Email</a>
 </p>
 
 ### î &nbsp; Currently
 
-- [Placeholder] What you're building or working on right now
-- [Placeholder] What you're studying, and where
-- [Placeholder] A club, research group, or side project you're active in
+- Building **Quad**, a full-stack campus marketplace app: React Native and TypeScript on a Node/Express API and PostgreSQL, deployed on AWS (Elastic Beanstalk, RDS, S3 + CloudFront, Cognito)
+- Studying Computer Science at **James Madison University**, B.S. expected May 2028
+- Recently a student researcher on the HCI team of JMU's **JACart** autonomous vehicle project, streaming ROS2 data into a live monitoring dashboard
 
 ### ĵ &nbsp; Featured
 
 <!-- FEATURED:START -->
 <p align="center">
+<a href="https://github.com/daffyfn902/CarbonCoach-HooHacks"><img src="assets/cards/CarbonCoach-HooHacks.svg" width="49%" alt="CarbonCoach-HooHacks"></a>
 <a href="https://github.com/daffyfn902/sudo_urec"><img src="assets/cards/sudo_urec.svg" width="49%" alt="sudo_urec"></a>
 <a href="https://github.com/daffyfn902/microsoftPremHackathon"><img src="assets/cards/microsoftPremHackathon.svg" width="49%" alt="microsoftPremHackathon"></a>
-<a href="https://github.com/daffyfn902/CarbonCoach-HooHacks"><img src="assets/cards/CarbonCoach-HooHacks.svg" width="49%" alt="CarbonCoach-HooHacks"></a>
 <a href="https://github.com/daffyfn902/Journi-s-ToDo-list"><img src="assets/cards/Journi-s-ToDo-list.svg" width="49%" alt="Journi-s-ToDo-list"></a>
 </p>
 <!-- FEATURED:END -->
@@ -34,34 +33,37 @@
 
 <!-- LATEST:START -->
 - **[sudo_urec](https://github.com/daffyfn902/sudo_urec)** · HTML · pushed 12 days ago  
-  <sub>make a thon submission</sub>
+  <sub>Makeathon submission.</sub>
 - **[microsoftPremHackathon](https://github.com/daffyfn902/microsoftPremHackathon)** · pushed 38 days ago  
-  <sub>microsoft x prem hackathon </sub>
+  <sub>Microsoft x Prem hackathon project.</sub>
 - **[CarbonCoach-HooHacks](https://github.com/daffyfn902/CarbonCoach-HooHacks)** · HTML · pushed 8 months ago  
-  <sub>tbd</sub>
+  <sub>Random Forest carbon-footprint predictor (R² 0.84) with Gemini-powered tips. Built at HooHacks.</sub>
 - **[Journi-s-ToDo-list](https://github.com/daffyfn902/Journi-s-ToDo-list)** · HTML · pushed 9 months ago  
-  <sub>Ai wrapped to do list for my friend journi</sub>
+  <sub>AI-wrapped to-do list built for a friend.</sub>
 <!-- LATEST:END -->
 
 ### w⃗ &nbsp; Experience
 
 | Where | Role | What I did |
 |---|---|---|
-| [Company / Lab] | [Role] | [Placeholder] One line about the impact you had. |
-| [Company / Lab] | [Role] | [Placeholder] One line about the impact you had. |
+| JMU JACart Autonomous Vehicle Project | Student Researcher, HCI Team<br><sub>Jan 2026 – May 2026</sub> | Built a real-time anomaly logging system in TypeScript and React that publishes ROS2 messages to a remote dashboard over ZeroTier, plus voice monitoring that turns ambient audio into anomaly messages. Hosted the dashboard on a JMU Linux server, integrating live data from four subteams. |
+| SaNDAI Global | Data & Research Intern<br><sub>Sept 2024 – Sept 2025</sub> | Built Tableau and Power BI dashboards from raw operational data, delivered client-facing research, and supported data storage and automation workflows across AWS and Azure. |
+| World Bank Group | Independent Evaluation Group Intern<br><sub>June 2024 – Aug 2024</sub> | Evaluated 200+ IEG Academy publications for training relevance and published 12 video publications on the IEG intranet. |
 
-### u⃗ &nbsp; Wins
+### u⃗ &nbsp; Hackathons & activities
 
-- [Placeholder] Award, hackathon placing, or competition result
-- [Placeholder] Another one
+- **HooHacks**: built [CarbonCoach](https://github.com/daffyfn902/CarbonCoach-HooHacks), a Flask + scikit-learn app that predicts carbon footprints (Random Forest, R² 0.84) and gives Gemini-powered recommendations
+- **Microsoft x Prem Hackathon**: [microsoftPremHackathon](https://github.com/daffyfn902/microsoftPremHackathon)
+- **Makeathon**: [sudo_urec](https://github.com/daffyfn902/sudo_urec)
+- **JACart Autonomous Vehicle Project**: human–computer interaction team
 
 ### det(A) &nbsp; Stack
 
-<!--
-  Replace the icon list with your own tools. Icon names: https://skillicons.dev
-  Example: <img src="https://skillicons.dev/icons?i=py,ts,react,nextjs,threejs,git" alt="stack">
--->
-[Placeholder] Add your tools here.
+<p>
+  <img src="https://skillicons.dev/icons?i=py,r,ts,js,java,react,nodejs,express,flask,fastapi,sklearn,postgres,aws,azure,git,ros&perline=8" alt="Python, R, TypeScript, JavaScript, Java, React, Node.js, Express, Flask, FastAPI, scikit-learn, PostgreSQL, AWS, Azure, Git, ROS">
+</p>
+
+<sub>Also: SQL, React Native, Tableau, Power BI, Gemini API, Claude, GitHub Copilot.</sub>
 
 ---
 

@@ -26,14 +26,14 @@
     <rect width="440" height="150" fill="url(#fade)"/>
     <!-- a little vector motif in the card's accent color -->
     <g class="tip" filter="url(#glow)">
-      <line x1="352" y1="96" x2="404" y2="44" stroke="#fb7185" stroke-width="3" stroke-linecap="round"/>
-      <path d="M412 36 L397 41 L407 51 Z" fill="#fb7185"/>
+      <line x1="352" y1="96" x2="404" y2="44" stroke="#fcd34d" stroke-width="3" stroke-linecap="round"/>
+      <path d="M412 36 L397 41 L407 51 Z" fill="#fcd34d"/>
     </g>
     <circle cx="352" cy="96" r="3" fill="#e8ecf4"/>
-    <rect x="0" y="0" width="4" height="150" fill="#fb7185"/>
+    <rect x="0" y="0" width="4" height="150" fill="#fcd34d"/>
   </g>
   <text x="24" y="42" class="name" font-size="22" fill="#e8ecf4">microsoftPremHackathon</text>
-  <text x="24" y="74" class="ui" font-size="13.5" fill="#9aa4b8">microsoft x prem hackathon</text>
+  <text x="24" y="74" class="ui" font-size="13.5" fill="#9aa4b8">Microsoft x Prem hackathon project.</text>
   <circle cx="30" cy="127" r="5" fill="#8b949e"/>
   <text x="42" y="131" class="ui" font-size="12.5" fill="#9aa4b8">—</text>
   <text x="63" y="131" class="ui" font-size="12.5" fill="#9aa4b8">★ 0</text>
