@@ -2,17 +2,16 @@
   "username": "daffyfn902",
   "featured": [
     "CarbonCoach-HooHacks",
-    "sudo_urec",
-    "Journi-s-ToDo-list"
+    "sudo_urec"
   ],
   "featured_count": 4,
   "latest_count": 5,
   "exclude": [
+    "Journi-s-ToDo-list",
     "microsoftPremHackathon"
   ],
   "descriptions": {
     "CarbonCoach-HooHacks": "Random Forest carbon-footprint predictor (R² 0.84) with Gemini-powered tips. Built at HooHacks.",
-    "sudo_urec": "Makeathon submission.",
-    "Journi-s-ToDo-list": "AI-wrapped to-do list built for a friend."
+    "sudo_urec": "Makeathon submission."
   }
 }

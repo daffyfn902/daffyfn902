@@ -21,7 +21,6 @@
 <p align="center">
 <a href="https://github.com/daffyfn902/CarbonCoach-HooHacks"><img src="assets/cards/CarbonCoach-HooHacks.svg" width="49%" alt="CarbonCoach-HooHacks"></a>
 <a href="https://github.com/daffyfn902/sudo_urec"><img src="assets/cards/sudo_urec.svg" width="49%" alt="sudo_urec"></a>
-<a href="https://github.com/daffyfn902/Journi-s-ToDo-list"><img src="assets/cards/Journi-s-ToDo-list.svg" width="49%" alt="Journi-s-ToDo-list"></a>
 </p>
 <!-- FEATURED:END -->
 
@@ -32,8 +31,6 @@
   <sub>Makeathon submission.</sub>
 - **[CarbonCoach-HooHacks](https://github.com/daffyfn902/CarbonCoach-HooHacks)** · HTML · pushed 8 months ago  
   <sub>Random Forest carbon-footprint predictor (R² 0.84) with Gemini-powered tips. Built at HooHacks.</sub>
-- **[Journi-s-ToDo-list](https://github.com/daffyfn902/Journi-s-ToDo-list)** · HTML · pushed 9 months ago  
-  <sub>AI-wrapped to-do list built for a friend.</sub>
 <!-- LATEST:END -->
 
 ### • Experience
