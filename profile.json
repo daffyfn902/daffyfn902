@@ -22,6 +22,6 @@
   ],
   "descriptions": {
     "CarbonCoach-HooHacks": "Random Forest carbon-footprint predictor (R² 0.84) with Gemini-powered tips. Built at HooHacks.",
-    "sudo_urec": "Makeathon submission."
+    "sudo_urec": "Forecasts how busy JMU's UREC would be, hour by hour, using simulated crowd data, with a 3D map and plain-English questions."
   }
 }

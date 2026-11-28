@@ -29,7 +29,7 @@
 
 <!-- LATEST:START -->
 - **[sudo_urec](https://github.com/daffyfn902/sudo_urec)** · HTML · pushed 13 days ago  
-  <sub>Makeathon submission.</sub>
+  <sub>Forecasts how busy JMU's UREC would be, hour by hour, using simulated crowd data, with a 3D map and plain-English…</sub>
 - **[CarbonCoach-HooHacks](https://github.com/daffyfn902/CarbonCoach-HooHacks)** · HTML · pushed 8 months ago  
   <sub>Random Forest carbon-footprint predictor (R² 0.84) with Gemini-powered tips. Built at HooHacks.</sub>
 <!-- LATEST:END -->
