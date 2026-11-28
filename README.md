@@ -8,6 +8,7 @@
 </p>
 
 <p align="center">
+  <a href="https://nathanbiru.vercel.app"><b>nathanbiru.vercel.app</b></a> &nbsp;/&nbsp;
   <a href="https://www.linkedin.com/in/nathanbiru">LinkedIn</a> &nbsp;/&nbsp;
   <a href="mailto:nathanbiru2007@gmail.com">Email</a>
 </p>
