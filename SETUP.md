@@ -10,7 +10,6 @@
 
 ## 2. Fill in your details
 - **`README.md`** — replace every `[bracketed placeholder]` (links, Currently, Experience, Wins, Stack).
-- **`assets/banner.svg`** — the name and tagline are at the bottom of the file under "Edit your text here".
 - **`profile.json`**
   - `username`: your GitHub username (optional when the Action runs — it fills this in automatically).
   - `featured`: repo names to show as cards, e.g. `["my-best-project", "another-one"]`. Leave empty to use your most-starred repos.
@@ -30,4 +29,4 @@ python scripts/build.py --user your-name   # your real repos
 Note: `--offline` writes placeholder cards/rows into README.md. Run it once without `--offline` (or let the Action run) before you're done.
 
 ## Notes
-- The banner and cards are animated SVGs (CSS animations — GitHub strips scripts but keeps these). They hold still for visitors who have "reduce motion" turned on.
+- The cards are animated SVGs (CSS animations — GitHub strips scripts but keeps these). They hold still for visitors who have "reduce motion" turned on.

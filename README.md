@@ -4,10 +4,6 @@
 -->
 
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Nathan — CS @ JMU · full-stack, cloud & ML — over a coordinate grid shearing and rotating with its basis vectors">
-</p>
-
-<p align="center">
   <a href="https://nathanbiru.vercel.app"><b>nathanbiru.vercel.app</b></a> &nbsp;/&nbsp;
   <a href="https://www.linkedin.com/in/nathanbiru">LinkedIn</a> &nbsp;/&nbsp;
   <a href="mailto:nathanbiru2007@gmail.com">Email</a>
