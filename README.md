@@ -19,6 +19,7 @@
 
 <!-- FEATURED:START -->
 <p align="center">
+<a href="mailto:nathanbiru2007@gmail.com?subject=Quad%20code%20walkthrough"><img src="assets/cards/Quad.svg" width="49%" alt="Quad"></a>
 <a href="https://github.com/daffyfn902/CarbonCoach-HooHacks"><img src="assets/cards/CarbonCoach-HooHacks.svg" width="49%" alt="CarbonCoach-HooHacks"></a>
 <a href="https://github.com/daffyfn902/sudo_urec"><img src="assets/cards/sudo_urec.svg" width="49%" alt="sudo_urec"></a>
 </p>

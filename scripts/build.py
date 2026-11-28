@@ -102,13 +102,44 @@ def card_svg(repo: dict, accent: str) -> str:
     )
     lang = repo.get("language") or "—"
     lang_color = LANG_COLORS.get(lang, "#8b949e")
-    stars = repo.get("stargazers_count", 0)
-    pushed = days_ago(repo["pushed_at"])
+
+    # Optional role badge after the name (e.g. "Founder"); width estimated from character counts.
+    badge_svg = ""
+    if repo.get("role"):
+        role = escape(repo["role"])
+        bx = 24 + len(repo["name"]) * 11.5 + 12
+        bw = len(repo["role"]) * 7.2 + 18
+        badge_svg = (
+            f'<rect x="{bx:.1f}" y="25" width="{bw:.1f}" height="22" rx="11" fill="#a78bfa" fill-opacity="0.12" '
+            f'stroke="#a78bfa" stroke-opacity="0.6"/>'
+            f'<text x="{bx + bw / 2:.1f}" y="40" text-anchor="middle" class="mono" font-size="11.5" fill="#a78bfa">{role}</text>'
+        )
+
+    # Footer: language · stars · last push for public repos; a lock + note for private projects.
+    if repo.get("private_note"):
+        lock_x = 416 - len(repo["private_note"]) * 5.9 - 17  # sits just left of the right-aligned note
+        footer_svg = (
+            f'<circle cx="30" cy="127" r="5" fill="{lang_color}"/>'
+            f'<text x="42" y="131" class="ui" font-size="12.5" fill="#9aa4b8">{escape(lang)}</text>'
+            f'<g transform="translate({lock_x:.1f} 120)" fill="none" stroke="#7fb2ff" stroke-width="1.6">'
+            '<rect x="0.5" y="5.5" width="10" height="7.5" rx="1.5"/><path d="M2.8 5.5V3.7a2.7 2.7 0 0 1 5.4 0v1.8"/></g>'
+            f'<text x="416" y="131" text-anchor="end" class="ui" font-size="12.5" fill="#7fb2ff">{escape(repo["private_note"])}</text>'
+        )
+    else:
+        stars = repo.get("stargazers_count", 0)
+        pushed = days_ago(repo["pushed_at"])
+        footer_svg = (
+            f'<circle cx="30" cy="127" r="5" fill="{lang_color}"/>'
+            f'<text x="42" y="131" class="ui" font-size="12.5" fill="#9aa4b8">{escape(lang)}</text>'
+            f'<text x="{56 + len(lang) * 7}" y="131" class="ui" font-size="12.5" fill="#9aa4b8">★ {stars}</text>'
+            f'<text x="416" y="131" text-anchor="end" class="ui" font-size="12.5" fill="#5e6b82">{escape(pushed)}</text>'
+        )
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="440" height="150" viewBox="0 0 440 150" role="img" aria-label="{name}">
   <style>
     .ui {{ font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }}
     .name {{ font-family: "CMU Serif", "Latin Modern Roman", Georgia, serif; }}
+    .mono {{ font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }}
     .tip {{ transform-origin: 382px 66px; animation: breathe 4s ease-in-out infinite; }}
     @keyframes breathe {{ 0%, 100% {{ opacity: .75; }} 50% {{ opacity: 1; }} }}
     @media (prefers-reduced-motion: reduce) {{ .tip {{ animation: none; }} }}
@@ -140,11 +171,9 @@ def card_svg(repo: dict, accent: str) -> str:
     <rect x="0" y="0" width="4" height="150" fill="{accent}"/>
   </g>
   <text x="24" y="42" class="name" font-size="22" fill="#e8ecf4">{name}</text>
+  {badge_svg}
   {desc_svg}
-  <circle cx="30" cy="127" r="5" fill="{lang_color}"/>
-  <text x="42" y="131" class="ui" font-size="12.5" fill="#9aa4b8">{escape(lang)}</text>
-  <text x="{56 + len(lang) * 7}" y="131" class="ui" font-size="12.5" fill="#9aa4b8">★ {stars}</text>
-  <text x="416" y="131" text-anchor="end" class="ui" font-size="12.5" fill="#5e6b82">{escape(pushed)}</text>
+  {footer_svg}
   <rect x="0.5" y="0.5" width="439" height="149" rx="14" fill="none" stroke="#1c2536"/>
 </svg>
 """
@@ -218,6 +247,21 @@ def main() -> None:
     if not wanted:
         wanted = sorted(repos, key=lambda r: (r.get("stargazers_count", 0), r["pushed_at"]), reverse=True)
     featured = wanted[: config.get("featured_count", 4)]
+
+    # Private projects (no public repo to read) come from profile.json "manual" and are shown first.
+    # Each: {"name", "description", "language", "role", "note", "href"}.
+    manual = [
+        {
+            "name": m["name"],
+            "description": m.get("description", ""),
+            "language": m.get("language"),
+            "role": m.get("role"),
+            "private_note": m.get("note", "Private"),
+            "html_url": m.get("href", ""),
+        }
+        for m in config.get("manual", [])
+    ]
+    featured = manual + featured
 
     latest = sorted(repos, key=lambda r: r["pushed_at"], reverse=True)[: config.get("latest_count", 5)]
 

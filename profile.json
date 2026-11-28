@@ -4,6 +4,16 @@
     "CarbonCoach-HooHacks",
     "sudo_urec"
   ],
+  "manual": [
+    {
+      "name": "Quad",
+      "description": "Full-stack campus marketplace app for college students: listings, housing, and services. React Native, Node/Express, PostgreSQL on AWS.",
+      "language": "TypeScript",
+      "role": "Founder",
+      "note": "Private · code available on request",
+      "href": "mailto:nathanbiru2007@gmail.com?subject=Quad%20code%20walkthrough"
+    }
+  ],
   "featured_count": 4,
   "latest_count": 5,
   "exclude": [

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="150" viewBox="0 0 440 150" role="img" aria-label="Quad">
+  <style>
+    .ui { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .name { font-family: "CMU Serif", "Latin Modern Roman", Georgia, serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .tip { transform-origin: 382px 66px; animation: breathe 4s ease-in-out infinite; }
+    @keyframes breathe { 0%, 100% { opacity: .75; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .tip { animation: none; } }
+  </style>
+  <defs>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse" x="352" y="96">
+      <path d="M22 0H0V22" fill="none" stroke="#16263f" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" x2="1">
+      <stop offset="0.55" stop-color="#0d1018"/>
+      <stop offset="0.8" stop-color="#0d1018" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="c"><rect width="440" height="150" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="440" height="150" fill="#0d1018"/>
+    <rect width="440" height="150" fill="url(#grid)"/>
+    <rect width="440" height="150" fill="url(#fade)"/>
+    <!-- a little vector motif in the card's accent color -->
+    <g class="tip" filter="url(#glow)">
+      <line x1="352" y1="96" x2="404" y2="44" stroke="#5eead4" stroke-width="3" stroke-linecap="round"/>
+      <path d="M412 36 L397 41 L407 51 Z" fill="#5eead4"/>
+    </g>
+    <circle cx="352" cy="96" r="3" fill="#e8ecf4"/>
+    <rect x="0" y="0" width="4" height="150" fill="#5eead4"/>
+  </g>
+  <text x="24" y="42" class="name" font-size="22" fill="#e8ecf4">Quad</text>
+  <rect x="82.0" y="25" width="68.4" height="22" rx="11" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.6"/><text x="116.2" y="40" text-anchor="middle" class="mono" font-size="11.5" fill="#a78bfa">Founder</text>
+  <text x="24" y="74" class="ui" font-size="13.5" fill="#9aa4b8">Full-stack campus marketplace app for college</text><text x="24" y="94" class="ui" font-size="13.5" fill="#9aa4b8">students: listings, housing, and services. React…</text>
+  <circle cx="30" cy="127" r="5" fill="#3178c6"/><text x="42" y="131" class="ui" font-size="12.5" fill="#9aa4b8">TypeScript</text><g transform="translate(192.5 120)" fill="none" stroke="#7fb2ff" stroke-width="1.6"><rect x="0.5" y="5.5" width="10" height="7.5" rx="1.5"/><path d="M2.8 5.5V3.7a2.7 2.7 0 0 1 5.4 0v1.8"/></g><text x="416" y="131" text-anchor="end" class="ui" font-size="12.5" fill="#7fb2ff">Private · code available on request</text>
+  <rect x="0.5" y="0.5" width="439" height="149" rx="14" fill="none" stroke="#1c2536"/>
+</svg>
