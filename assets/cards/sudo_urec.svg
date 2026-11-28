@@ -37,6 +37,6 @@
   <circle cx="30" cy="127" r="5" fill="#e34c26"/>
   <text x="42" y="131" class="ui" font-size="12.5" fill="#9aa4b8">HTML</text>
   <text x="84" y="131" class="ui" font-size="12.5" fill="#9aa4b8">★ 0</text>
-  <text x="416" y="131" text-anchor="end" class="ui" font-size="12.5" fill="#5e6b82">pushed 12 days ago</text>
+  <text x="416" y="131" text-anchor="end" class="ui" font-size="12.5" fill="#5e6b82">pushed 13 days ago</text>
   <rect x="0.5" y="0.5" width="439" height="149" rx="14" fill="none" stroke="#1c2536"/>
 </svg>

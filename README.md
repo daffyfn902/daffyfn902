@@ -21,7 +21,6 @@
 <p align="center">
 <a href="https://github.com/daffyfn902/CarbonCoach-HooHacks"><img src="assets/cards/CarbonCoach-HooHacks.svg" width="49%" alt="CarbonCoach-HooHacks"></a>
 <a href="https://github.com/daffyfn902/sudo_urec"><img src="assets/cards/sudo_urec.svg" width="49%" alt="sudo_urec"></a>
-<a href="https://github.com/daffyfn902/microsoftPremHackathon"><img src="assets/cards/microsoftPremHackathon.svg" width="49%" alt="microsoftPremHackathon"></a>
 <a href="https://github.com/daffyfn902/Journi-s-ToDo-list"><img src="assets/cards/Journi-s-ToDo-list.svg" width="49%" alt="Journi-s-ToDo-list"></a>
 </p>
 <!-- FEATURED:END -->
@@ -29,10 +28,8 @@
 ### • Latest work
 
 <!-- LATEST:START -->
-- **[sudo_urec](https://github.com/daffyfn902/sudo_urec)** · HTML · pushed 12 days ago  
+- **[sudo_urec](https://github.com/daffyfn902/sudo_urec)** · HTML · pushed 13 days ago  
   <sub>Makeathon submission.</sub>
-- **[microsoftPremHackathon](https://github.com/daffyfn902/microsoftPremHackathon)** · pushed 38 days ago  
-  <sub>Microsoft x Prem hackathon project.</sub>
 - **[CarbonCoach-HooHacks](https://github.com/daffyfn902/CarbonCoach-HooHacks)** · HTML · pushed 8 months ago  
   <sub>Random Forest carbon-footprint predictor (R² 0.84) with Gemini-powered tips. Built at HooHacks.</sub>
 - **[Journi-s-ToDo-list](https://github.com/daffyfn902/Journi-s-ToDo-list)** · HTML · pushed 9 months ago  
@@ -50,7 +47,6 @@
 ### • Hackathons & activities
 
 - **HooHacks**: built [CarbonCoach](https://github.com/daffyfn902/CarbonCoach-HooHacks), a Flask + scikit-learn app that predicts carbon footprints (Random Forest, R² 0.84) and gives Gemini-powered recommendations
-- **Microsoft x Prem Hackathon**: [microsoftPremHackathon](https://github.com/daffyfn902/microsoftPremHackathon)
 - **Makeathon**: [sudo_urec](https://github.com/daffyfn902/sudo_urec)
 - **JACart Autonomous Vehicle Project**: human–computer interaction team
 
