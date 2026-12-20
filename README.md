@@ -28,11 +28,11 @@
 ### • Latest work
 
 <!-- LATEST:START -->
-- **[player-valuation-model](https://github.com/daffyfn902/player-valuation-model)** · Python · pushed 20 days ago  
+- **[player-valuation-model](https://github.com/daffyfn902/player-valuation-model)** · Python · pushed 21 days ago  
   <sub>Player Valuation Model v1: estimates Transfermarkt market values of 2025/26 Premier League players from season stats…</sub>
-- **[sudo_urec](https://github.com/daffyfn902/sudo_urec)** · HTML · pushed 34 days ago  
+- **[sudo_urec](https://github.com/daffyfn902/sudo_urec)** · HTML · pushed 35 days ago  
   <sub>Forecasts how busy JMU's UREC would be, hour by hour, from simulated crowd data, with a 3D map and plain-English Q&amp;A.</sub>
-- **[CarbonCoach-HooHacks](https://github.com/daffyfn902/CarbonCoach-HooHacks)** · HTML · pushed 8 months ago  
+- **[CarbonCoach-HooHacks](https://github.com/daffyfn902/CarbonCoach-HooHacks)** · HTML · pushed 9 months ago  
   <sub>Random Forest carbon-footprint predictor (R² 0.84) with Gemini-powered tips. Built at HooHacks.</sub>
 <!-- LATEST:END -->
 
